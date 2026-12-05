@@ -103,9 +103,9 @@ Before submitting the portfolio, add the following:
 
 - [x] Accepted submission screenshots in each problem's `screenshots/` folder.
 - [ ] HackerRank badge screenshots in the relevant `screenshots/` folders.
-- [ ] Your HackerRank profile URL in the [HackerRank Profile](#hackerrank-profile) section above.
+- [x] Your HackerRank profile URL in the [HackerRank Profile](#hackerrank-profile) section above.
 
-Accepted-submission screenshots for all five problems have been added. Badge screenshots and the HackerRank profile URL are still pending.
+Accepted-submission screenshots and the HackerRank profile URL are in place. Badge screenshots are still pending.
 
 ## Future Goals
 

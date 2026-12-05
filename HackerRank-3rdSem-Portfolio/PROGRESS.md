@@ -23,7 +23,7 @@ All five requested Python solutions have been accepted on HackerRank, with submi
 - [x] Submitted solutions on HackerRank and recorded acceptance.
 - [x] Added accepted-submission screenshots.
 - [ ] Add HackerRank badge screenshots.
-- [ ] Replace the HackerRank profile URL placeholder in the root README.
+- [x] Add the HackerRank profile URL to the root README.
 
 ## Skills Learned
 
