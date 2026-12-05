@@ -102,14 +102,16 @@ HackerRank-3rdSem-Portfolio/
 Before submitting the portfolio, add the following:
 
 - [x] Accepted submission screenshots in each problem's `screenshots/` folder.
-- [ ] HackerRank badge screenshots in the relevant `screenshots/` folders.
+- [x] HackerRank badge screenshot added to the portfolio.
 - [x] Your HackerRank profile URL in the [HackerRank Profile](#hackerrank-profile) section above.
 
-Accepted-submission screenshots and the HackerRank profile URL are in place. Badge screenshots are still pending.
+Accepted-submission screenshots, the profile badge screenshot, and the HackerRank profile URL are in place.
+
+![HackerRank profile badges](badges.png)
 
 ## Future Goals
 
 - Complete more data-structure and algorithm challenges.
-- Add verified HackerRank acceptance and badge evidence.
+- Continue earning HackerRank badges and adding evidence.
 - Keep explanations, test cases, and complexity analyses up to date.
 - Extend the portfolio with problems from additional topics.

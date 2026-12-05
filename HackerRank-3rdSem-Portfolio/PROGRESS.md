@@ -12,7 +12,7 @@
 
 ## Problem Status
 
-All five requested Python solutions have been accepted on HackerRank, with submission screenshots added to their matching `screenshots/` folders. The HackerRank profile URL and badge screenshots still need to be added.
+All five requested Python solutions have been accepted on HackerRank, with submission screenshots added to their matching `screenshots/` folders. The HackerRank profile URL and profile badge screenshot are also included.
 
 ## Completion Summary
 
@@ -22,7 +22,7 @@ All five requested Python solutions have been accepted on HackerRank, with submi
 - [x] Documented time and auxiliary-space complexity.
 - [x] Submitted solutions on HackerRank and recorded acceptance.
 - [x] Added accepted-submission screenshots.
-- [ ] Add HackerRank badge screenshots.
+- [x] Add the HackerRank profile badge screenshot.
 - [x] Add the HackerRank profile URL to the root README.
 
 ## Skills Learned
