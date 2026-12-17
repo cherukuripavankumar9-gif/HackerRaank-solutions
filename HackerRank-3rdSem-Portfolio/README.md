@@ -6,8 +6,8 @@ A collection of Python solutions to selected HackerRank practice problems, prepa
 
 | Field | Details |
 |---|---|
-| Name | Kuppala Lohitha Tanmaye |
-| SRN | R25EQ037 |
+| Name | Cherukuri Pavan kumar |
+| SRN | R25EQ016 |
 | Program | B.Tech Information Science and Engineering |
 | Semester | 3rd Semester |
 | Course | Portfolio Building |
